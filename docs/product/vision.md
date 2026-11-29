@@ -78,7 +78,7 @@
 
 | 時期 | マイルストーン |
 |------|----------------|
-| TBD | 技術調査（T-1: LINE のトーク履歴の取得、T-2: 端末から AI サービスへの写真送信、T-3: PO 以外から個人を特定できない保管）と ADR の作成 |
+| TBD | 技術調査と ADR の確定（[ADR-0002](../adr/0002-line-talk-history-acquisition.md): LINE のトーク履歴の取得、[ADR-0003](../adr/0003-meal-photo-estimation.md): 食事写真からの概算、[ADR-0004](../adr/0004-po-only-identifiable-storage.md): PO 以外から個人を特定できない保管、[ADR-0005](../adr/0005-supporter-scoped-data-model.md): 支援者の印を付けたデータ構造） |
 | TBD | 専門家への確認（卒業後データの永続保持、同意の撤回の扱い、開示・削除の求めへの対応、仮名加工情報／匿名加工情報の位置付け） |
 | TBD | 機能仕様の具体化（初期の表示項目、気分の選択肢、アクションの通知の有無など） |
 | TBD | MVP リリース |
